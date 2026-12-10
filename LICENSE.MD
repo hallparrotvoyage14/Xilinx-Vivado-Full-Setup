@@ -6,18 +6,17 @@ Xilinx Vivado — Windows setup and configuration · Premium workspace · Zero n
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Xilinx Vivado Full** for Windows.
+> **This is the download page.** Use the link below to get **Xilinx Vivado Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[beerlkbbxue.moltora.com](https://beerlkbbxue.moltora.com/)** |
-| **Full URL** | `https://beerlkbbxue.moltora.com/` |
+| **Direct link** | **[Link](https://mhstughbaps.stelvano.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[beerlkbbxue.moltora.com](https://beerlkbbxue.moltora.com/)** in your browser
+1. Open **[Download](https://mhstughbaps.stelvano.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
